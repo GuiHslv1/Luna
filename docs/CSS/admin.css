@@ -1,0 +1,160 @@
+
+.admin-main {
+    min-height: calc(100vh - 140px);
+    padding: 140px 7% 60px;
+}
+
+.admin-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px;
+    background: var(--background-light);
+    border: 1px solid var(--border);
+}
+
+.admin-container h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.admin-description {
+    color: var(--text-light);
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.admin-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form label {
+    font-size: 12px;
+    font-weight: 700;
+    margin: 15px 0 8px;
+}
+
+.admin-form input,
+.search-container input {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid var(--border);
+    outline: none;
+    font-size: 13px;
+    color: var(--text);
+}
+
+.admin-form input:focus,
+.search-container input:focus {
+    border-color: var(--primary-dark);
+}
+
+.admin-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.admin-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.admin-list-header h2 {
+    font-size: 23px;
+}
+
+.delete-all-button,
+.delete-user-button {
+    border: none;
+    background: #a64f4f;
+    color: white;
+    padding: 11px 15px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+.admin-user-list {
+    list-style: none;
+}
+
+.admin-user-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    background: var(--background);
+}
+
+.admin-user-info h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.admin-user-info p {
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.admin-user-info small {
+    font-size: 10px;
+    color: var(--text-light);
+}
+
+.empty-message {
+    color: var(--text-light);
+    font-size: 13px;
+    padding: 15px 0;
+}
+
+.admin-footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--text-light);
+}
+
+@media (max-width: 600px) {
+
+    .admin-main {
+        padding: 115px 5% 40px;
+    }
+
+    .admin-container {
+        padding: 25px;
+    }
+
+    .admin-container h1 {
+        font-size: 32px;
+    }
+
+    .admin-list-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-user-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
