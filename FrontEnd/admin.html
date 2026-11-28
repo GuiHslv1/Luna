@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luna | Administração</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/admin.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-symbol">🐶</span>
+            <span>
+                Luna
+                <small>Clínica e Estética Pet</small>
+            </span>
+        </a>
+
+        <nav class="header-actions">
+            <a href="index.html" class="text-button">
+                Voltar ao site
+            </a>
+        </nav>
+    </header>
+
+    <main class="admin-main">
+
+        <section class="admin-container">
+
+            <p class="eyebrow">ÁREA ADMINISTRATIVA</p>
+
+            <h1>Gerenciar usuários.</h1>
+
+            <p class="admin-description">
+                Cadastre e gerencie os usuários da plataforma Luna.
+            </p>
+
+            <!-- FORMULÁRIO -->
+            <form id="adminForm" class="admin-form">
+
+                <label for="adminName">Nome do usuário</label>
+                <input
+                    type="text"
+                    id="adminName"
+                    placeholder="Digite o nome do usuário"
+                    required
+                >
+
+                <label for="adminEmail">E-mail</label>
+                <input
+                    type="email"
+                    id="adminEmail"
+                    placeholder="Digite o e-mail"
+                    required
+                >
+
+                <div class="admin-buttons">
+
+                    <button type="submit" class="primary-button">
+                        Cadastrar
+                    </button>
+
+                    <button type="reset" class="secondary-button">
+                        Limpar campos
+                    </button>
+
+                </div>
+
+            </form>
+
+            <div class="admin-list-header">
+
+                <h2>Usuários cadastrados</h2>
+
+                <button
+                    type="button"
+                    id="deleteAllButton"
+                    class="delete-all-button"
+                >
+                    Excluir todos
+                </button>
+
+            </div>
+
+            <!-- PESQUISA -->
+            <div class="search-container">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Pesquisar por nome ou e-mail..."
+                >
+
+            </div>
+
+            <!-- LISTA -->
+            <ul id="adminUserList" class="admin-user-list"></ul>
+
+            <p id="emptyMessage" class="empty-message">
+                Nenhum usuário cadastrado.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="admin-footer">
+        <p>© 2026 Luna - Clínica e Estética Pet</p>
+    </footer>
+
+    <script src="JS/admin.js"></script>
+
+</body>
+</html>
