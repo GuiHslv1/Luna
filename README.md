@@ -41,7 +41,6 @@ Luna/
 ## Integrantes
 
 - Daniela Romão Maciel
-- Bryan Oliveira Faria
 - Guilherme Henrique Silva
 
 ## Como executar
